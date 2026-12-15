@@ -1,6 +1,6 @@
 # VOLTEX — Procedural Energy Toolkit for Foundry Nuke
 
-![VOLTEX before and after showcase](images/VOLTEX_Before_After.webp)
+![VOLTEX before and after showcase](VOLTEX_Before_After.webp)
 
 **VOLTEX** is a procedural energy toolkit built as a gizmo for Foundry Nuke. It is designed to create and customize energy beams, laser-like effects, plasma and other stylized energy elements directly inside Nuke.
 
